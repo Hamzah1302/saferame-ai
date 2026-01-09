@@ -1,0 +1,15 @@
+# Abaikan Virtual Environment (PENTING!)
+venv/
+env/
+.env
+
+# Abaikan Python Cache (Sampah runtime)
+__pycache__/
+*.pyc
+
+# Abaikan Model (Opsional: Jika nanti kamu punya model >100MB, hapus tanda pagar di bawah)
+# models/*.pt
+
+# Abaikan file sistem operasi
+.DS_Store
+Thumbs.db

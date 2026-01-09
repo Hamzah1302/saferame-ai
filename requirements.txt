@@ -1,0 +1,8 @@
+streamlit
+opencv-python
+numpy
+mediapipe
+Pillow
+torch
+torchvision
+scikit-image
